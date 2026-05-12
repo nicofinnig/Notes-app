@@ -1,0 +1,41 @@
+# AI assistant guidance — local only, never delivered with the project
+/CLAUDE.md
+.claude/
+
+# Environment files (except .env.example)
+.env
+.env.local
+backend/config/.env
+
+# SQLite database + WAL/journal files
+backend/db/*.sqlite
+backend/db/*.sqlite-journal
+backend/db/*.sqlite-wal
+backend/db/*.sqlite-shm
+
+# PHP / Composer (project currently has no composer deps,
+# but ignore in case any are added later)
+/vendor/
+backend/vendor/
+composer.phar
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
